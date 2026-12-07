@@ -1,2 +1,0 @@
-# FoodBridge
-Hackathon project 
